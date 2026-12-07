@@ -411,7 +411,7 @@ bns	bounce
 bnst	bounced
 bn	bound
 bnre	boundary
-bnn	bounden
+bn-n	bounden
 bnl	boundless
 nbn^t	unbounded
 bn-te	bounty

@@ -1748,7 +1748,7 @@ stutd	strutted
 stub	stub
 stubl	stubble
 stube~n	stubborn
-stube~nnes	stubbornness
+stube~n-nes	stubbornness
 stuko	stucco
 stud	stud
 stde	study
