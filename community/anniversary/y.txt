@@ -1,0 +1,9 @@
+a|~d	yard
+a|	yeah
+a|	yes
+a|ld	yield
+us	yours
+us-s	yours
+u-s	yourself
+u-ss	yourselves
+uss	yourselves
