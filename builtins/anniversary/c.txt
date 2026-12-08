@@ -49,7 +49,7 @@ kambrk	cambric
 kaml	camel
 kampan	campaign
 kamfr	camphor
-kann	Canadian
+kan-n	Canadian
 	
 # Page 26 Column 3	
 kanl	canal
@@ -572,7 +572,7 @@ klend	cleaned
 klene~	cleaner
 klenes	cleanest
 klenenes	cleanliness
-klennes	cleanness
+klen-nes	cleanness
 n-klen	unclean
 kle	clear
 kle^j	clearage
@@ -1741,7 +1741,7 @@ kmbrus	cumbrous
 kmbrsm	cumbersome
 n-kmbr	encumber
 n-kmbrans	encumbrance
-nn-kmbr^t	unencumbered
+n-n-kmbr^t	unencumbered
 keum^uv	cumulative
 akeum^u	accumulate
 keunefm	cuneiform

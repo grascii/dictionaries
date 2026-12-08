@@ -727,15 +727,15 @@ anev	anniversary
 a\d	anno Domini
 anota	annotate
 anotsh	annotation
-anns	announce
-annst	announced
-annsm	announcement
-annser	announcer
+an-ns	announce
+an-nst	announced
+an-nsm	announcement
+an-nser	announcer
 anunsa&'sh	annunciation
 anunsa&'^r	annunciator
-dnns	denounce
-prnns	pronounce
-unannst	unannounced
+dn-ns	denounce
+prn-ns	pronounce
+unan-nst	unannounced
 anoe	annoy
 	
 # Page 10 Column 2	

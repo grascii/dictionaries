@@ -218,7 +218,7 @@ on^d	onward
 thon	thereon
 un	one
 non	no one
-onnes	oneness
+un-nes	oneness
 unss	oneself
 unsi^t	one-sided
 one	only
@@ -243,7 +243,7 @@ opn'a~d	open-hearted
 # Page 152 Column 1	
 opnarth	open-hearth
 opne	openly
-opnnes	openness
+opn-nes	openness
 opnrk	openwork
 ropn	reopen
 unopnd	unopened

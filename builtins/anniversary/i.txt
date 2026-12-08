@@ -719,7 +719,7 @@ nfmsh	information
 nfmatv	informative
 nfme~	informer
 msnfm	misinform
-nnfm^t	uninformed
+n-nfm^t	uninformed
 nfraksh	infraction
 nfranj	infrangible
 nfrek	infrequent
@@ -802,7 +802,7 @@ nju^t	injured
 njus	injuries
 njuus	injurious
 nju	injury
-nnju^t	uninjured
+n-nju^t	uninjured
 njus-s	injustice
 njus	unjust
 enk	ink
@@ -1106,7 +1106,7 @@ n^ven	intervene
 	
 # Page 114 Column 3	
 ? n^vnsh	intervention
-nonn^vnsh	non-intervention
+non-n^vnsh	non-intervention
 n^veu	interview
 n^uev	interweave
 ntes(ta	intestate

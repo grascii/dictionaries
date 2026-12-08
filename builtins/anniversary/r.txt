@@ -615,7 +615,7 @@ renu	renew
 renu^b	renewable
 renul	renewal
 renomnat	renominate
-renns	renounce
+ren-ns	renounce
 renunsa&'sh	renunciation
 	
 # Page 188 Column 3	

@@ -333,7 +333,7 @@ mazerka	mazurka
 megr	meager
 men	mean
 mene	meanly
-mennes	meanness
+men-nes	meanness
 mntm	meantime
 mni~	meanwhile
 ma&'ndr	meander
@@ -653,7 +653,7 @@ msna	misname
 msnome~	misnomer
 msplas	misplace
 msprent	misprint
-msprnns	mispronounce
+msprn-ns	mispronounce
 msko_t	misquote
 msred	misread
 msrp	misrepresent

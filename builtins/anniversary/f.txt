@@ -230,7 +230,7 @@ fi^r	finder
 fis	finds
 fin	fine
 find	fined
-finnes	fineness
+fin-nes	fineness
 fine~e	finery
 rfine~e	refinery
 fenge~	finger
