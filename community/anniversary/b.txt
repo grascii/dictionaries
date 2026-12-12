@@ -24,7 +24,7 @@ bent	bent
 bds	bids
 bind'	binding
 blu	blew
-blindnes	blindness
+blind-nes	blindness
 bostfnes	boastfulness
 boel'	boiling
 bode|~	borders
@@ -36,7 +36,7 @@ brkn	broken
 bruth-s(	brother's
 bruths(	brothers
 brot	brought
-bnch	brunch
+brnch	brunch
 brutlisd	brutalized
 bruts	brutes
 bld'	building
