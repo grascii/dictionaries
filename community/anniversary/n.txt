@@ -7,6 +7,6 @@ nus	news
 nus-stn	newsstand
 nept	nipped
 no	no
-nons	nouns
-num	numeric
-netrents	nutrients
+n-ns	nouns
+neum	numeric
+nutrents	nutrients

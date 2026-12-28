@@ -1,4 +1,3 @@
-mag	magasine
 manstrem	mainstream
 mak'	making
 maltrets	maltreats
@@ -6,7 +5,7 @@ mans	man's
 mnfes-s	manifests
 mne|~	manners
 mrs	markets
-maret	married
+mared	married
 marvs	marvels
 mathtshs	mathematicians
 me	me
@@ -25,16 +24,14 @@ meds-s(	midsts
 mildr	milder
 min	mine
 mneste|~	ministers
-mslat	mislaid
+mslad	mislaid
 msled	misled
 moleks	molecules
-momus	momentus
 mnetis'	monetizing
 mnleth	monolithic
 mnths(	months
-mnthe	monthy
 motl	motel
-mo'	moving
+mu'	moving
 mr	mr
 mrs	mrs
 mu^tus	multitudes
