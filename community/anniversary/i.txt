@@ -2,7 +2,7 @@ a	i
 id	i had
 ad^o(s	ideologies
 egnusnes	igneousness
-elumatd	illuminated
+elumnatd	illuminated
 emetas	imitates
 emetshs	imitations
 emn^s	immensity
@@ -17,15 +17,15 @@ mputns	imputents
 n	in
 enamsb	inadmissable
 e^nshs	inclinations
-nkgrus	incongrouous
-nk-ssnses	inconsistencies
+n-kgrus	incongrouous
+n-k-ssnses	inconsistencies
 ne~mnsh	indetermination
 nda&'	india
 ndspube	indisputably
 nduslesash	industrialization
 enevtbe	inevitably
-nes^be	inextricably
-nf-s	influences
+nes^kbe	inextricably
+nfs	influences
 nfra^strktr	infrastructure
 nfeus	infuses
 en'abtns	inhabitants
@@ -34,10 +34,10 @@ n-mats	inmates
 enovashs	innovations
 n-n-dt^t	innundated
 np	input
-nsofas	insofar
-nsts	institutes
+n-sofa	insofar
+n-sts	institutes
 ns^kt	instructed
-n-tn^ss	intensities
+ntn^s-s	intensities
 n^fer^t	interfered
 n^meds	intermediates
 n^pt	interpreted

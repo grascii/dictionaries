@@ -1,6 +1,6 @@
 dansers	dancers
 dnjuse	dangerously
-dota|~	daughters
+dote|~	daughters
 dseptve	deceptively
 dsi'	deciding
 de^nshs	declensions
@@ -24,7 +24,7 @@ dpndnses	dependencies
 dpnds	depends
 dpresha&'t^e	depreciatingly
 dri^t	derived
-dsen-dns	descendants
+dsendns	descendants
 dsevd	deserved
 dstablesash	destabilization
 dteksh	detection
@@ -61,7 +61,7 @@ dstb^e	disturbingly
 dstbs	disturbs
 dvesv	divisive
 dokms	documents
-do'	doing
+du'	doing
 don	don't
 d-n	done
 dors	doors

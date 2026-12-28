@@ -37,7 +37,7 @@ klass	classes
 klep'	clipping
 klose	closely
 knis	cognize
-koe'ne	coherently
+ko'erente	coherently
 ko'ots	cohorts
 kolabra^rs	collaborators
 kol^ve	collectively
@@ -81,7 +81,7 @@ k-s(^nts	constraints
 k-s(uls	consuls
 ksu^nts	consultants
 ktns	contains
-ktamatd	contaminated
+ktamnatd	contaminated
 k^ra&es	contrariwise
 k^bs	contributes
 koodnats	coordinates
@@ -91,7 +91,7 @@ korptd	corrupted
 korp'	corrupting
 kosm^o(s	cosmologies
 kosm^ost	cosmologist
-cosmos	cosmos
+kosmos	cosmos
 kd-n	couldn't
 k-s(el	counsel
 knts	counts

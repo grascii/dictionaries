@@ -1,6 +1,6 @@
 glvanisd	galvanized
 gagntun	gargantuan
-garn-ms	garments
+garms	garments
 garne|~	garners
 jens	generals
 jenet^a	genetic
@@ -10,9 +10,9 @@ glof^t	glorified
 gs	goes
 g.	going
 gs	goods
-grama~ns-s	grammarians
+grama~ns	grammarians
 grantd	granted
-gav^a|d	graveyard
+grav^a|d	graveyard
 gra	grey
 grotsknes	grotesqueness
 grnds	grounds

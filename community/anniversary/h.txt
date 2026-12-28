@@ -27,9 +27,9 @@ v'	having
 'onerb	honourable
 'op'	hoping
 'orn	horn
-orskps	horoscopes
+'ors(kps	horoscopes
 'us^'olds	households
 'um~e	humour
 'ered	hurried
 'e~ts	hurts
-ipo^st^a	hypostatic
+'ipo^st^a	hypostatic
