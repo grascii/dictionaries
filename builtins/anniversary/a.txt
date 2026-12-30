@@ -105,9 +105,9 @@ abstnr	abstainer
 abstmus	abstemious
 abstnens	abstinence
 abstnnt	abstinent
-abs(k	abstract
-abs(kte	abstractedly
-abs(ksh	abstraction
+absk	abstract
+abskte	abstractedly
+absksh	abstraction
 abstrus	abstruse
 abse~d	absurd
 abse~dte	absurdity
